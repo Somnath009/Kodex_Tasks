@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: black;
+    color: white
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    width: 300px;
+
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+p{
+    font-size: larger;
+}
+
+button{
+    width: fit-content;
+    padding: 10px 12px;
+}
